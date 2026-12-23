@@ -10,9 +10,9 @@ pipeline and most of its codebase rewritten, so it's now maintained as an
 independent project. Our thanks to Giandonato for the original idea and
 groundwork.
 
-- **Try it free:** [qr.ensembia.com](https://qr.ensembia.com) - fully functional OSS test
-  instance. [Register your own free account](https://qr.ensembia.com/register.php)
-  (email + a self-hosted CAPTCHA, no third-party service) - no shared demo login needed.
+- **Try it free:** [app.qrforge.eu](https://app.qrforge.eu/register.php) - register a free
+  account (email + a self-hosted CAPTCHA, no third-party service). It runs on our hosted
+  edition; the paid extras are off for free accounts.
 - **Commercial VIP edition:** the ability to give sub-users the ability to create
   QR codes as well, from their own (sub)account. If you have a bigger organisation,
   having more users being able to create new QR codes delegates your workload. To

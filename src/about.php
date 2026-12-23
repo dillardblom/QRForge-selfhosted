@@ -48,12 +48,11 @@ require_once BASE_PATH . '/includes/auth_validate.php';
                 </div>
                 <div class="card-body">
                     <p>
-                        This is the free, open-source (MIT) edition of QRForge. It runs unmodified
-                        as a live, fully functional try-out at
-                        <a href="https://qr.ensembia.com" target="_blank">qr.ensembia.com</a> -
-                        <a href="https://qr.ensembia.com/register.php" target="_blank">register your
-                        own free account</a> there (email + a self-hosted CAPTCHA, no third-party
-                        service).
+                        This is the free, open-source (MIT) edition of QRForge. Want to try it
+                        without installing anything?
+                        <a href="https://app.qrforge.eu/register.php" target="_blank">Register a
+                        free account</a> at app.qrforge.eu (email + a self-hosted CAPTCHA, no
+                        third-party service).
                     </p>
                     <p>
                         The commercial VIP edition (paid create-rights and logo-embedded QR codes)
