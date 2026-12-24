@@ -12,7 +12,10 @@ groundwork.
 
 - **Try it free:** [app.qrforge.eu](https://app.qrforge.eu/register.php) - register a free
   account (email + a self-hosted CAPTCHA, no third-party service). It runs on our hosted
-  edition; the paid extras are off for free accounts.
+  VIP edition, so the paid extras are part of the same app, but they stay locked
+  until you take out a subscription. Apart from that, what a free account sees is
+  nearly identical to this open-source version, with small differences such as a
+  live preview while you design a code.
 - **Commercial VIP edition:** the ability to give sub-users the ability to create
   QR codes as well, from their own (sub)account. If you have a bigger organisation,
   having more users being able to create new QR codes delegates your workload. To
