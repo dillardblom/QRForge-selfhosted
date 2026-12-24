@@ -51,7 +51,7 @@ RUN cp -R ./php-qrcode/src /var/www/html/
 
 WORKDIR /var/www/html
 RUN composer update
-RUN composer require phpmailer/phpmailer:^6.9
+RUN composer require phpmailer/phpmailer:^7.4
 COPY ./src ./
 COPY ./db/migrations ./db/migrations
 RUN chown -R www-data:www-data /var/www/html \
